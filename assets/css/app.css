@@ -1,0 +1,198 @@
+@keyframes fadeEffect {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* ERROR */
+.error-wrap {
+	position: fixed;
+	top: 0;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	background: rgb(0, 0, 0,.5);
+	z-index: 9999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.error-box {
+	background: var(--theme-color);
+	width: 50%;
+	text-align: center;
+	height: 300px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+	padding: 5%;
+	text-transform: uppercase;
+	color: #fff;
+}
+.error-box h4{
+  color: inherit;
+}
+.error-close {
+	position: absolute;
+	top: 2%;
+	right: 1%;
+	transition: .3s ease;
+	cursor: pointer;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	text-align: center;
+	font-size: 20px;
+}
+.threeD-btn,
+.choose-color-main-wrap,
+.selected-color,
+.config-content-title,
+.preview-wheel,
+.error-wrap,
+.thankyou-area,
+.contact-form-area,
+.config-content,
+.select-color-main,
+.choose-color-category ul li,
+.config-category,
+.config-content-wrap,
+.config-pointer,
+.placeholder-logo,
+.config-part-category img,
+.choose-color-page,
+.select-color-title h5,
+.choose-color-title h6,
+.threeD-btn,
+.invert-btn,
+.action-btns button,
+.config-navigation {
+  display: none;
+  animation: 0.5s fadeEffect ease;
+}
+.choose-color-main > i.running-move {
+  display: none;
+}
+.config-part-category img {
+  animation-duration: 0s;
+}
+.config-pointer.active,
+.choose-color-main-wrap.active,
+.selected-color.active,
+.thankyou-area.active,
+.contact-form-area.active,
+.config-content.active,
+.config-category.active,
+.config-content-wrap.active,
+.placeholder-logo.active,
+.config-part-category img.active,
+.choose-color-title h6.active,
+.config-navigation.active {
+  display: block;
+}
+
+.preview-wheel.active,
+.config-content-title.bounce-pop.active,
+.error-wrap.active,
+.choose-color-page.active {
+  display: flex;
+}
+.choose-color-main > i.running-move.active,
+.choose-color-category,
+.choose-color-category ul li.active,
+.threeD-btn.active,
+.invert-btn.active,
+.action-btns button.active {
+  display: inline-block;
+}
+
+.threeD-btn{
+  display: none !important;
+}
+.color-fixed {
+  display: inline-block !important;
+}
+
+.boxed-blur,
+.select-color-category.boxed-blur:first-child {
+  filter: blur(8px);
+  pointer-events: none !important;
+  display: block;
+}
+.select-color-category.boxed-blur {
+  display: none;
+}
+.clean-color {
+	margin-right: 10px;
+	opacity: 0.1;
+	pointer-events: none;
+	cursor: pointer;
+	position: absolute;
+	top: 50%;
+	left: 0;
+	transform: translate(0%, -50%);
+	color: #fff;
+	z-index: 2;
+	transition: .3s ease;
+	display: grid;
+	place-content: center;
+	background: var(--theme-color);
+	border-radius: .6em;
+	height: 2.5em;
+	width: 2.5em;
+}
+.clean-color:hover {
+  opacity: 1;
+}
+
+.clean-color.active {
+  pointer-events: all;
+}
+
+.config-pointer-wrap,
+.config-part-page,
+.config-part-category img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+.config-pointer-wrap {
+  z-index: 99;
+}
+.placeholder-logo {
+  padding: 50px 0;
+}
+.selected-color {
+  transition: 0.3s ease;
+}
+.config-wheel-wrap {
+	position: relative;
+	display: inline-block;
+	transition: .5s ease;
+	transform: translate(50%) rotate(360deg);
+}
+.last-preview-config,
+.config-wheel-wrap {
+	margin-right: -15%;
+}
+.loaded .config-wheel-wrap {
+	transform: translate(0%) rotate(0deg);
+}
+.wheel-shadow {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  z-index: -1;
+  transform: translate(-50%);
+}
+.last-preview-config {
+  position: relative;
+}
